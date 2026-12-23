@@ -1,0 +1,68 @@
+{
+ "model": {
+  "hidden": 384,
+  "layers": 2,
+  "emb": 96,
+  "params": 1473569,
+  "epochs_trained": 5,
+  "checkpoint_epoch": 5,
+  "val_bits": 2.0741,
+  "test_bits": 2.2214,
+  "wall_seconds": 96.3,
+  "history": [
+   {
+    "epoch": 1,
+    "train_bits": 2.657,
+    "val_bits": 2.3127,
+    "seconds": 94.3
+   },
+   {
+    "epoch": 2,
+    "train_bits": 2.0912,
+    "val_bits": 2.1546,
+    "seconds": 91.9
+   },
+   {
+    "epoch": 3,
+    "train_bits": 1.9757,
+    "val_bits": 2.1165,
+    "seconds": 92.1
+   },
+   {
+    "epoch": 4,
+    "train_bits": 1.9073,
+    "val_bits": 2.085,
+    "seconds": 93.0
+   },
+   {
+    "epoch": 5,
+    "train_bits": 1.848,
+    "val_bits": 2.0741,
+    "seconds": 94.5
+   }
+  ],
+  "vocab": 65
+ },
+ "baselines": {
+  "uniform": {
+   "val": 6.0224,
+   "test": 6.0224,
+   "alphabet": 65
+  },
+  "1gram": {
+   "val": 3.595,
+   "test": 3.5365,
+   "seconds": 0.6
+  },
+  "2gram": {
+   "val": 2.8993,
+   "test": 2.828,
+   "seconds": 1.0
+  },
+  "5gram": {
+   "val": 3.0654,
+   "test": 2.9476,
+   "seconds": 3.6
+  }
+ }
+}
